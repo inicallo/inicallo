@@ -12,7 +12,7 @@
 
 ### 🛠️ **Tech Stack & Expertise**  
 
-- ✅ Languages: TypeScript, JavaScript,HTML, CSS, SQL
+- ✅ Languages: TypeScript, JavaScript, HTML, CSS, SQL
 - ✅ Frameworks: React, Node.js with Express
 - ✅ Databases: MonggoDB, MySQL
 - ✅ Testing & Tools: Postman, Git and GitHub
